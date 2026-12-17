@@ -663,7 +663,9 @@ A demonstration video is available in the repository:
 
 ## License
 
-No license has currently been specified for this repository. All rights and permissions remain with the repository owner unless a license is added.
+This project is licensed under the [MIT License](LICENSE).
+
+You are free to use, modify, and distribute this project, subject to the terms and conditions of the MIT License.
 
 ---
 
